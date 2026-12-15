@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-873-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic8730",
+  "ontologySha256": "5ba7ff79402cc227c7723289c291ede29628ceaa1a149b1c69f5f4193052e30d",
+  "ontologyMetadataSha256": "a628aff8da2837fe90d0ee7c01e6c7980773380ab0599d204a2090e85f212c04",
+  "sdkTreeSha256": "64883d5567606f5a3a30854ef288be726040a529a732aad3931d2e8773325880",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "b01ab09a7e170a64726e9c0ac5fc859d31e3ce7f8b814771a9d4d134b6891d58"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "e18e346cfaa2f48b02c1fe3b31e4134f86a42af4bde28772054d81c2863d184a"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "bc2b0c68ff32519d8192c04958fbacf70d124fbd00ca6c360c5f5c604858dd45"
+    },
+    {
+      "path": "sdk/ontology/actions/approveCarePlan.ts",
+      "sha256": "5f9b9d7b69dcafe84fe15b690987dacbfb8dc2e11ab407820e58db327aef22fa"
+    },
+    {
+      "path": "sdk/ontology/actions/finalizeResidentIntake.ts",
+      "sha256": "936b0e9ea4c229d7e6bdfefd4e3b3c8c069973b6696d812bd7a5375c05e914a2"
+    },
+    {
+      "path": "sdk/ontology/actions/renewJurisdictionAssessment.ts",
+      "sha256": "42887648d412e8f7c5d23799b88aff3847f8bf7fcc7d7db18368c224bc61694e"
+    },
+    {
+      "path": "sdk/ontology/actions/resolveIncidentResponse.ts",
+      "sha256": "931e254a886dcbebf8e4efa7c8a6f143461f28c0534bceb50742617700e8d72c"
+    },
+    {
+      "path": "sdk/ontology/actions/screenIncidentReport.ts",
+      "sha256": "d1383932b5203cf9839302a6a3ecf01b6c1c155852ce6ec8e755bc0508dc577b"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "9009ed5f649928842da447dac405acb3543185431490eee4c31c2c81f0bea4e2"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "e9090955ae22583ffec61c816bafe281a2d5834190594b8d90ed8bd2273a070e"
+    },
+    {
+      "path": "sdk/ontology/objects/CarePlan.ts",
+      "sha256": "8c7622e85bdf67bb043b444bda53a99604afde9841ddd3be5d809f4f6c36c5e4"
+    },
+    {
+      "path": "sdk/ontology/objects/FacilityOperator.ts",
+      "sha256": "1aa2a8a91d2637ea6ff4ef0c4415c3fd2451373278a7fdbfe3964033a5ccef57"
+    },
+    {
+      "path": "sdk/ontology/objects/IncidentReport.ts",
+      "sha256": "6ada8ebd740459c8fc7c9531cbb907f37d69665856a9342c10830e80a02feba0"
+    },
+    {
+      "path": "sdk/ontology/objects/IncidentResponse.ts",
+      "sha256": "e62a5afc69c1ff9dcc55633bfcda044aefb5b43b3bc9a1280fc02625a165e776"
+    },
+    {
+      "path": "sdk/ontology/objects/JurisdictionAssessment.ts",
+      "sha256": "34ca31d0d060001207222467ce4ca5b00ba84bc66b3b173ac36f42ddbc753a1e"
+    },
+    {
+      "path": "sdk/ontology/objects/ResidentIntake.ts",
+      "sha256": "4c536998f6e62dbaffac75bfcea2149390ef885015944c4762ab3e49c708a813"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
